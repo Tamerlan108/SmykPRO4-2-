@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="SmykPRO4(2).vcxproj" />
+  <Project Path="SmykPRO4(2).vcxproj" Id="ce6a4c8e-741f-4896-9751-19495dde741d" />
 </Solution>
