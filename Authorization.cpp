@@ -63,6 +63,7 @@ bool Login()
 					std::wcout << L"Ваш уровень доступа: " << statusArr[i] << L"\n";
 					currentId = userId[i];
 					currentStatus = statusArr[i];
+					Sleep(1600);
 					return true;
 				}
 			}
@@ -104,15 +105,15 @@ void SuperAdminMenu()
 		}
 		else if (choose == L"4")
 		{
-
+			RemoveProduct();
 		}
 		else if (choose == L"5")
 		{
-
+			ChangePrice();
 		}
 		else if (choose == L"6")
 		{
-
+			ChangeStorage();
 		}
 		else if (choose == L"7")
 		{
