@@ -1,9 +1,6 @@
 #ifndef _AUTHORIZATION_HPP_
 #define _AUTHORIZATION_HPP_
 
-
-#include "ServiceFunctions.hpp"
-#include "Accounts.hpp"
 #include "Storage.hpp"
 
 void Start();

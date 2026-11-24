@@ -1,7 +1,7 @@
 #ifndef _STORAGE_HPP_
 #define _STORAGE_HPP_
 
-#include "ServiceFunctions.hpp"
+#include "Accounts.hpp"
 
 //размер массивов склада
 extern size_t sizeSt;
@@ -26,5 +26,7 @@ void ChangePrice();
 void ChangeStorage();
 void AddNewProduct();
 void ChangeProductName();
+void DeleteProduct();
+void ChangeStorageLimits();
 
 #endif // !_STORAGE_HPP_
