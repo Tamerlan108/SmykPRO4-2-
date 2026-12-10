@@ -9,7 +9,17 @@ void Start()
 		{
 			if (currentStatus == L"SuperAdmin")
 			{
+				std::wstring choose = L"0";
+				std::wcout << L"\nВыберите - основной склад = 1 или создать склад = 2\n";
+				Getline(choose);
+				if(choose == L"1")
+				{
 				CreateStorage();
+				}
+				else if (choose == L"2")
+				{
+					CreateNewStorage();
+				}
 				SuperAdminMenu();
 			}
 			else if (currentStatus == L"Admin")

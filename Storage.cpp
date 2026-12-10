@@ -687,6 +687,51 @@ void ChangeStorageLimits()
 	std::wcout << L"В процессе разработки\n\n";
 	Sleep(1500);
 }
-	
+
+void CreateNewStorage(int mode)
+{
+
+	if (mode == 0 && !IsStorageCreated)
+	{
+
+		size_t idArrStatic[1]{ };
+		std::wstring nameArrStatic[1]
+		{
+
+		};
+		size_t countArrStatic[1]{ };
+		double priceArrStatic[1]{ };
+
+		sizeSt = 0;
+		idArr = nullptr;
+		nameArr = nullptr;
+		countArr = nullptr;
+		priceArr = nullptr;
+
+
+
+		FillArray(idArr, idArrStatic, sizeSt);
+		FillArray(nameArr, nameArrStatic, sizeSt);
+		FillArray(countArr, countArrStatic, sizeSt);
+		FillArray(priceArr, priceArrStatic, sizeSt);
+
+
+
+		for (size_t i = 0; i < sizeSt; i++)
+		{
+			currentStorageSize += countArrStatic[i];
+		}
+
+		IsStorageCreated = true;
+	}
+
+	else
+	{
+		std::wcout << L"Склад уже создан";
+	}
+	ChangeStorage();
+}
+
+
 
 

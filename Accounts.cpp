@@ -327,7 +327,7 @@ bool CheckPass(const std::wstring& pass)
 		}
 
 	}
-	if (symbolCount > 1 && letterCount > 4 && letterCapCount > 1 && numberCount > 2)
+	if (symbolCount >= 1 && letterCount >= 4 && letterCapCount >= 1 && numberCount >= 2)
 	{
 		return true;
 	}
