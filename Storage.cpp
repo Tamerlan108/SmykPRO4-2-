@@ -72,7 +72,7 @@ void ShowStorage(int mode)
 				<< L"\t\t"<< countArr[i] << L"\t" << std::setprecision(2) << priceArr[i] << L"\n";
 		}
 		std::wcout << L"\n\n";
-		system("pause");
+		
 	}
 	else if (mode == 1)
 	{
